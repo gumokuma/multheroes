@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог персонажей советских мультфильмов.">
+  <title>Обратная связь — МультГерои</title>
+  <link rel="icon" href="assets/uh.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('multheroes.theme');
+      document.documentElement.dataset.theme = ['light','dark'].includes(saved)
+        ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch {}
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">МультГерои<span aria-hidden="true">✷</span></a>
+      <button type="button" class="theme-toggle" id="theme" aria-pressed="false">Тёмная тема</button>
+      <nav class="site-header__nav" aria-label="Главное меню"><a href="index.html">Главная</a><a href="catalog.html">Персонажи</a><a href="films.html">Мультфильмы</a><a href="favorites.html">Избранное</a><a href="feedback.html" aria-current="page">Обратная связь</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap page">
+    
+<h1>Обратная связь</h1><p class="lead">Предложите персонажа или оставьте замечание. Сообщение сохраняется только в этом браузере.</p>
+<form class="feedback" id="feedback">
+  <label class="field">Тема<select name="topic" required><option value="">Выберите тему</option><option>Предложить героя</option><option>Исправить описание</option><option>Другое</option></select></label>
+  <label class="field">Имя<input name="name" autocomplete="given-name" required minlength="2" maxlength="60"></label>
+  <label class="field">Сообщение<textarea name="message" rows="5" required minlength="10" maxlength="1000" aria-describedby="message-rule"></textarea><span id="message-rule" class="field__hint">От 10 до 1000 символов</span></label>
+  <button type="submit" class="button">Сохранить сообщение</button>
+</form>
+<p id="feedback-status" class="status" role="status"></p>
+<section id="saved-feedback" class="saved-feedback" hidden><h2>Последнее сообщение</h2><p id="saved-topic"></p><p id="saved-message"></p><button id="clear-feedback" class="button button--muted" type="button">Удалить сообщение</button></section>
+
+    <noscript><p>Для интерактивных функций включите JavaScript.</p></noscript>
+  </main>
+  <footer class="site-footer"><div class="wrap site-footer__inner"><a class="brand" href="index.html">МультГерои</a><a href="sources.html">Источники изображений</a></div></footer>
+</body>
+</html>

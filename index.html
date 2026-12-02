@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог персонажей советских мультфильмов.">
+  <title>Главная — МультГерои</title>
+  <link rel="icon" href="assets/uh.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('multheroes.theme');
+      document.documentElement.dataset.theme = ['light','dark'].includes(saved)
+        ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch {}
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">МультГерои<span aria-hidden="true">✷</span></a>
+      <button type="button" class="theme-toggle" id="theme" aria-pressed="false">Тёмная тема</button>
+      <nav class="site-header__nav" aria-label="Главное меню"><a href="index.html" aria-current="page">Главная</a><a href="catalog.html">Персонажи</a><a href="films.html">Мультфильмы</a><a href="favorites.html">Избранное</a><a href="feedback.html">Обратная связь</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap page">
+    
+<section class="intro">
+  <div class="intro__copy">
+    <h1>Герои советских мультфильмов</h1>
+    <p>Найдите знакомого героя, вспомните его историю и соберите список любимых персонажей.</p>
+    <a class="button" href="catalog.html">Смотреть персонажей</a>
+  </div>
+  <figure class="intro__figure"><img src="assets/nu-pogodi.jpg" alt="Волк и Заяц в мультфильме «Ну, погоди!»" width="640" height="420"><figcaption>Волк и Заяц в «Ну, погоди!»</figcaption></figure>
+</section>
+<section class="feature"><div class="feature__header"><h2>Знакомые герои</h2><a href="catalog.html">Весь каталог</a></div><div id="featured" class="card-grid"></div></section>
+
+    <noscript><p>Для интерактивных функций включите JavaScript.</p></noscript>
+  </main>
+  <footer class="site-footer"><div class="wrap site-footer__inner"><a class="brand" href="index.html">МультГерои</a><a href="sources.html">Источники изображений</a></div></footer>
+</body>
+</html>

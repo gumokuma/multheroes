@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог персонажей советских мультфильмов.">
+  <title>Источники изображений — МультГерои</title>
+  <link rel="icon" href="assets/uh.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('multheroes.theme');
+      document.documentElement.dataset.theme = ['light','dark'].includes(saved)
+        ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch {}
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">МультГерои<span aria-hidden="true">✷</span></a>
+      <button type="button" class="theme-toggle" id="theme" aria-pressed="false">Тёмная тема</button>
+      <nav class="site-header__nav" aria-label="Главное меню"><a href="index.html">Главная</a><a href="catalog.html">Персонажи</a><a href="films.html">Мультфильмы</a><a href="favorites.html">Избранное</a><a href="feedback.html">Обратная связь</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap page">
+    <h1>Источники изображений</h1><p class="lead">Кадры использованы в учебном проекте. Права на изображения и персонажей принадлежат правообладателям.</p><ul class="source-list"><li><a href="https://www.karusel-tv.ru/announce/6102-nu_pogodi">Ну, погоди!</a></li><li><a href="https://aif.ru/culture/book/neznayka_bobik_i_barbos_i_esche_8_veselyh_personazhey_nikolaya_nosova">Незнайка</a></li><li><a href="https://multiki.mult.tv/uh-ty-govorjaschaja-ryba">Э-эх</a></li><li><a href="https://yandex.ru/video/preview/541307695811343802">Большой Ух</a></li><li><a href="https://babysongs.ru/images/artists/kot-leopold.jpg">Кот Леопольд</a></li><li><a href="https://www.kino-teatr.ru/movie/kadr/84467/337187.jpg">Фунтик</a></li><li><a href="https://audiobaby.net/multiki-onlajn/popugaj-kesha">Кеша</a></li><li><a href="https://www.meme-arsenal.com/create/template/12545644">Винни-Пух, Пятачок и Иа</a></li><li><a href="https://yandex.ru/video/preview/17922121086242969774">Котёнок Гав и Шарик</a></li><li><a href="https://pikabu.ru/story/19_lyubopyitnyikh_faktov_o_multfilme_nu_pogodi_kotoryie_mnogie_ne_znayut_13222283">Волк</a></li><li><a href="https://stuki-druki.com/film/nu-pogodi-3.php">Заяц</a></li><li><a href="https://www.kinomania.ru/movies/vinni-pukh/frames">Винни-Пух</a></li><li><a href="https://pikabu.ru/story/domashnee_zadanie_obshchaya_psikhologiya_vinnipukh_10011617">Пятачок</a></li><li><a href="https://www.karusel-tv.ru/announce/9841-vinni_puh_i_den_zabot">Ослик Иа</a></li><li><a href="https://www.maximonline.ru/entertainment/samye-smeshnye-koty-v-sovetskikh-multfilmakh-id921991/">Котёнок Гав</a></li><li><a href="https://sub-cult.ru/kino/raytings/14584-sovetskie-multfilmy-smysl-kotorykh-my-ne-ponyali-v-detstve">Щенок Шарик</a></li></ul>
+    <noscript><p>Для интерактивных функций включите JavaScript.</p></noscript>
+  </main>
+  <footer class="site-footer"><div class="wrap site-footer__inner"><a class="brand" href="index.html">МультГерои</a><a href="sources.html">Источники изображений</a></div></footer>
+</body>
+</html>
